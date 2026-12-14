@@ -1,7 +1,7 @@
 # Amazon Sales Analysis Dashboard using Microsoft Excel
 
 ## Project Overview
-This project focuses on analyzing Amazon sales data using Microsoft Excel. An interactive dashboard was developed to understand sales performance, product trends, regional sales, payment preferences, and customer experience.
+**This project focuses on analyzing Amazon sales data using Microsoft Excel. An interactive dashboard was developed to understand sales performance, product trends, regional sales, payment preferences, and customer experience.**
 
 ## Key Performance Indicators (KPIs)
 - Total Sales
